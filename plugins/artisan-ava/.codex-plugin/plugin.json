@@ -1,0 +1,13 @@
+{
+  "name": "artisan-ava",
+  "version": "0.1.0",
+  "description": "Use Codex to work with Artisan campaigns, prospect lists, outreach tasks, and performance.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Artisan / Ava",
+    "shortDescription": "Create and manage Artisan campaigns and outreach",
+    "longDescription": "Use the Artisan / Ava skill to draft campaigns, work with prospect lists, review outreach, and check performance in your Artisan account.",
+    "developerName": "MacKitchin",
+    "category": "Productivity"
+  }
+}

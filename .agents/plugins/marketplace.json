@@ -1,0 +1,20 @@
+{
+  "name": "artisan-ava",
+  "interface": {
+    "displayName": "Artisan / Ava"
+  },
+  "plugins": [
+    {
+      "name": "artisan-ava",
+      "source": {
+        "source": "local",
+        "path": "./plugins/artisan-ava"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
